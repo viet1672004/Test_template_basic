@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>LoveLink ❤️</title>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+</head>
+
+<body>
+
+    <!-- Canvas trái tim -->
+    <canvas id="heartCanvas"></canvas>
+
+    <!-- Overlay -->
+    <div class="overlay"></div>
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1 id="coupleName">
+                Loading...
+            </h1>
+
+            <p id="loveMessage">
+                ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Avatar -->
+    <section class="avatar-section">
+
+        <div class="avatar-wrapper">
+
+            <img
+                id="avatar"
+                src=""
+                alt="Love Avatar"
+            >
+
+        </div>
+
+    </section>
+
+    <!-- Countdown -->
+    <section class="countdown-section">
+
+        <h2>
+            ❤️ Together For ❤️
+        </h2>
+
+        <div class="countdown-box">
+
+            <div class="count-item">
+                <span id="days">0</span>
+                <small>Days</small>
+            </div>
+
+            <div class="count-item">
+                <span id="hours">0</span>
+                <small>Hours</small>
+            </div>
+
+            <div class="count-item">
+                <span id="minutes">0</span>
+                <small>Minutes</small>
+            </div>
+
+            <div class="count-item">
+                <span id="seconds">0</span>
+                <small>Seconds</small>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Letter -->
+    <section class="letter-section">
+
+        <button id="openLetterBtn">
+            💌 Open Letter
+        </button>
+
+    </section>
+
+    <!-- Modal -->
+    <div id="letterModal">
+
+        <div class="letter-container">
+
+            <button id="closeModal">
+                ✕
+            </button>
+
+            <h2>
+                For You ❤️
+            </h2>
+
+            <div id="letterContent"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Music -->
+    <audio
+        id="bgMusic"
+        loop
+    >
+        <source
+            src="assets/music.mp3"
+            type="audio/mpeg"
+        >
+    </audio>
+
+    <!-- Music Toggle -->
+    <button id="musicBtn">
+        🎵
+    </button>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
